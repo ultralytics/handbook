@@ -46,7 +46,7 @@ The root `mkdocs.yml` is the transitional Zensical-compatible manifest consumed 
 
 Production rendering does not run in this repository. The centralized publisher reads `mkdocs.yml` and `docs/en/` from `main`; Zensical provides a minimal local preview and strict content-validation path without production-owned site chrome.
 
-Deploys: after strict validation, `ci.yml` POSTs `VERCEL_HANDBOOK_DEPLOY_HOOK` on every non-PR run on `main` (push, daily schedule, manual); PRs and other refs only validate. Releases: `tag.yml` is manual `workflow_dispatch` only, gated to the `ultralytics/handbook` repo and actor `glenn-jocher`; it publishes a git tag plus an AI-summarized GitHub release — nothing is published to a package registry.
+Deploys: after strict validation, `ci.yml` POSTs `VERCEL_HANDBOOK_DEPLOY_HOOK` on every push and manual run on `main`; PRs, the daily schedule and other refs only validate. Releases: `tag.yml` is manual `workflow_dispatch` only, gated to the `ultralytics/handbook` repo and actor `glenn-jocher`; it publishes a git tag plus an AI-summarized GitHub release — nothing is published to a package registry.
 
 The publisher generates translations from `docs/en/`; never add translated source directories.
 
