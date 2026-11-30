@@ -56,7 +56,7 @@ The site will be available at `http://127.0.0.1:8000`. Changes to source files t
 
 ## 📤 Deployment
 
-After validation, every push to `main` triggers the production publisher through a deploy hook. A daily scheduled run provides a backstop.
+After validation, every push to `main` triggers the production publisher through a deploy hook. A daily scheduled run validates only.
 
 ## 💡 Contributing
 
