@@ -1,6 +1,6 @@
 ---
 description: Ultralytics Security & Compliance Team overview covering responsibilities, contact information, mandatory training, and annual compliance calendar.
-keywords: Ultralytics security team, compliance, ISO 27001, SOC 2, GDPR, security training, Vanta, Rippling MDM, EU AI act, HIPAA
+keywords: Ultralytics security team, compliance, ISO 27001, SOC 2, GDPR, security training, Vanta, MDM, EU AI act, HIPAA
 ---
 
 # Ultralytics Security & Compliance Team
@@ -89,19 +89,23 @@ Approved in Vanta. Key policies are published on the Trust Center; others are sh
 
 - Information Security Policy
 - Information Security Management System (ISMS) Policy
+- Procedure for the Control of Documented Information
 - Information Security & Privacy Risk Assessment and Treatment Policy
 - Access Control Policy
 - Asset Management Policy
 - Cryptography Policy
 - Data Management Policy
-- Secure Development Policy
+- Secure Engineering Principles
+- Quality Assurance Principles
 - Third-Party Management Policy
-- Personnel Security and Awareness Policy
-- Incident Response Plan
+- People Security Policy
+- Incident Response Plan (including HIPAA Addendum)
 - Business Continuity and Disaster Recovery Plan
-- Code of Conduct
+- Code of Business Conduct and Ethics
 - GDPR Compliance Policy
 - HIPAA Compliance Policy
+- HIPAA Workstation Security Policy
+- Statement of Applicability
 
 ### Compliance Attestations
 
@@ -123,6 +127,7 @@ Approved in Vanta. Key policies are published on the Trust Center; others are sh
 | **GDPR** (General Data Protection Regulation) | All employees              | Vanta    |
 | **General Security Awareness Training**       | All employees              | Vanta    |
 | **Secure Code Training**                      | YOLO & Platform teams only | Vanta    |
+| **HIPAA Security Awareness Training**         | Personnel with ePHI access | Vanta    |
 
 ### Employee Policies & Guidelines
 
@@ -133,7 +138,7 @@ Approved in Vanta. Key policies are published on the Trust Center; others are sh
 ### Security & Training Tools
 
 - **[Vanta](https://app.vanta.com/c/ultralytics/employee/onboarding)**: Delivers mandatory training programs and employee-applicable policies
-- **Rippling MDM**: Manages and secures all company devices
+- **Mobile Device Management (MDM)**: Manages and secures all company devices
 
 ## Compliance Calendar & Audits
 

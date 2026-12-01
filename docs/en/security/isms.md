@@ -26,7 +26,7 @@ keywords: Ultralytics ISMS, information security, ISO 27001, SOC 2, data protect
 
     ***
 
-    SOC 2 Type I attested and ISO/IEC 27001:2022 certified, providing independent verification of our security controls. SOC 2 Type II and the ISO 27001 surveillance audit are targeted for Q1 2027.
+    ISO/IEC 27001:2022 certified, with a SOC 2 Type I report covering the Security, Availability and Confidentiality criteria, providing independent verification of our security controls. The SOC 2 Type II observation period is under way; the Type II and ISO 27001 surveillance audits are targeted for Q1 2027.
 
 - :material-refresh: **Continuous Improvement**
 
@@ -72,7 +72,7 @@ flowchart TD
 
     ***
 
-    Leaders from Legal, Security, and Engineering oversee ISMS performance and approve key security decisions.
+    Leaders from Legal, Security, and Engineering oversee ISMS performance, approve key security decisions, and review the ISMS at least annually in the management review.
 
 - :material-shield-account: **Security & Compliance Team**
 
@@ -90,16 +90,16 @@ flowchart TD
 
 ## Security Control Framework
 
-| Domain                       | Controls                                                          |
-| ---------------------------- | ----------------------------------------------------------------- |
-| **Access Management**        | Role-based access with least-privilege principles                 |
-| **Data Protection**          | Classification, handling, and protection of sensitive information |
-| **Asset Management**         | Lifecycle management of physical and virtual assets               |
-| **Third-Party Risk**         | Vendor security assessments and ongoing monitoring                |
-| **Incident Response**        | Rapid detection, containment, and resolution procedures           |
-| **Business Continuity**      | Disaster recovery and operational resilience planning             |
-| **Secure Development**       | Security integrated throughout the software development lifecycle |
-| **Vulnerability Management** | Continuous identification and remediation of security weaknesses  |
+| Domain                       | Controls                                                                                     |
+| ---------------------------- | -------------------------------------------------------------------------------------------- |
+| **Access Management**        | Role-based, least-privilege access with MFA and periodic access reviews                      |
+| **Data Protection**          | Classification, handling, and protection of sensitive information                            |
+| **Asset Management**         | Lifecycle management of physical and virtual assets                                          |
+| **Third-Party Risk**         | Vendor security assessments and ongoing monitoring                                           |
+| **Incident Response**        | Rapid detection, containment, and resolution procedures                                      |
+| **Business Continuity**      | Disaster recovery and operational resilience planning                                        |
+| **Secure Development**       | Security integrated throughout the software development lifecycle                            |
+| **Vulnerability Management** | Continuous code scanning, annual penetration testing, and remediation of security weaknesses |
 
 ## Compliance & Audit Program
 
@@ -108,6 +108,7 @@ flowchart TD
     | Activity                                     | Status / Target |
     | -------------------------------------------- | --------------- |
     | Regular risk assessments & internal reviews  | Ongoing         |
+    | Internal audit (external firm), management review & penetration test | Annually |
     | SOC 2 Type I & ISO 27001 audit (independent) | Completed       |
     | HIPAA Security Rule self-assessment          | Completed       |
     | SOC 2 Type II & ISO 27001 surveillance audit | Q1 2027         |
@@ -129,5 +130,6 @@ Our GRC platform (**[Vanta](https://app.vanta.com/)**) provides real-time compli
     | Channel                         | Details                                                                          |
     | ------------------------------- | -------------------------------------------------------------------------------- |
     | **Email**                       | [security@ultralytics.com](mailto:security@ultralytics.com)                      |
+    | **Lost or stolen devices**      | `#help-it` on Slack                                                              |
     | **Trust Center**                | [trust.ultralytics.com](https://trust.ultralytics.com)                           |
     | **Open-Source Security Policy** | [docs.ultralytics.com/help/security](https://docs.ultralytics.com/help/security) |

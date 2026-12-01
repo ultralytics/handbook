@@ -1,7 +1,7 @@
 ---
 title: Employee Security & Compliance
 description: Ultralytics employee security and compliance requirements covering background checks, mandatory training, performance reviews, and offboarding procedures.
-keywords: Ultralytics security compliance, employee security requirements, mandatory training, GDPR, CCPA, security awareness, Vanta, offboarding
+keywords: Ultralytics security compliance, employee security requirements, mandatory training, GDPR, CCPA, HIPAA, security awareness, Vanta, offboarding
 ---
 
 # What to Expect: Security & Compliance Requirements for Employees
@@ -42,7 +42,7 @@ flowchart TD
 
     ***
 
-    Standard background verification for all new team members as required by local law. This protects everyone on our team.
+    Standard background verification for all new hires through our screening provider, as permitted by local law, completed before your start date. This protects everyone on our team.
 
 - :material-file-sign: **Security Agreements**
 
@@ -50,6 +50,7 @@ flowchart TD
     - **NDA**: Protects confidential information
     - **Employment Contract**: References Code of Business Conduct
     - **Policy Acknowledgment**: Via Vanta compliance system
+    - **Code of Conduct Acknowledgment**: Via Vanta at hire and annually
 
 </div>
 
@@ -67,11 +68,11 @@ flowchart TD
 
     === "Policy Acknowledgment"
 
-        Formal acknowledgment of security responsibilities through [Vanta](https://app.vanta.com/), our compliance management system.
+        Formal acknowledgment of security responsibilities and the [Code of Business Conduct and Ethics](../legal/code-of-business-conduct-and-ethics.md) through [Vanta](https://app.vanta.com/), our compliance management system. Policy acknowledgment is repeated whenever a policy is materially updated, and the Code is acknowledged annually.
 
 ## Required Training
 
-!!! warning "Mandatory Training - Complete During Onboarding"
+!!! warning "Mandatory Training - Complete Within 14 Days of Your Start Date"
 
     All new team members complete these training modules to gain practical knowledge for their role:
 
@@ -92,6 +93,14 @@ flowchart TD
     | **Secure Code Training** | 60 min   | Vanta    |
 
     *YOLO and Platform teams only: Identifying and preventing security vulnerabilities using OWASP standards*
+
+=== "ePHI Access"
+
+    | Training Module                       | Platform |
+    | ------------------------------------- | -------- |
+    | **HIPAA Security Awareness Training** | Vanta    |
+
+    *Personnel with access to electronic protected health information (ePHI): Platform team (including the CEO), Client Team (Customer Success and Solutions Engineering), and Security & Compliance Team*
 
 !!! tip "Training Access"
 
@@ -134,6 +143,10 @@ flowchart TD
     - [x] Achievement of specific role objectives
     - [x] Security awareness and compliance
 
+### Changing Roles
+
+When you change role or team, access you no longer need is removed and new access is granted on a need-to-know, least-privilege basis. Access is also checked in our quarterly access reviews.
+
 ### Staying Informed
 
 ```mermaid
@@ -151,7 +164,7 @@ Security regulations and threats evolve constantly. We'll keep you updated throu
 
 !!! success "Stay Alert"
 
-    Follow our `#compliance` Slack channel for real-time updates.
+    Follow our `#compliance` Slack channel for real-time updates, including phishing and executive impersonation alerts. Report suspected phishing or social engineering to the Security & Compliance Team without delay.
 
 ## When Employment Ends
 
@@ -161,7 +174,7 @@ Security regulations and threats evolve constantly. We'll keep you updated throu
 
     === "Access Revocation"
 
-        - All system access revoked on agreed termination date
+        - All system access revoked on the agreed termination date, completed within 24 hours
         - Immediate removal from all platforms and tools
         - No exceptions for personal data access
 
@@ -181,13 +194,13 @@ Security regulations and threats evolve constantly. We'll keep you updated throu
 
 ### Offboarding Checklist
 
-| Task                       | When          | Owner  |
-| -------------------------- | ------------- | ------ |
-| Sign termination agreement | Last day      | You    |
-| Return equipment           | Within 3 days | You    |
-| System access revoked      | Last day      | IT     |
-| Final expense submission   | Within 7 days | You    |
-| Exit interview             | Last week     | People |
+| Task                       | When            | Owner  |
+| -------------------------- | --------------- | ------ |
+| Sign termination agreement | Last day        | You    |
+| Return equipment           | Within 3 days   | You    |
+| System access revoked      | Within 24 hours | IT     |
+| Final expense submission   | Within 7 days   | You    |
+| Exit interview             | Last week       | People |
 
 ## Contact & Support
 
@@ -205,7 +218,7 @@ Security regulations and threats evolve constantly. We'll keep you updated throu
 
         ---
 
-        `#help-it` on Slack
+        `#help-it` on Slack, including lost or stolen devices
 
     -   :material-scale-balance: **Legal/Compliance**
 
@@ -213,6 +226,12 @@ Security regulations and threats evolve constantly. We'll keep you updated throu
 
         [legal@ultralytics.com](mailto:legal@ultralytics.com)
         `#compliance` on Slack
+
+    -   :material-account-voice: **Report a Concern**
+
+        ---
+
+        [Anonymous reporting form](../legal/code-of-business-conduct-and-ethics.md#anonymous-reporting), no retaliation
 
     -   :material-account-group: **People Questions**
 
