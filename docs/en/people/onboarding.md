@@ -3,7 +3,7 @@ description: Ultralytics onboarding guide for new team members covering first we
 keywords: Ultralytics onboarding, new employee guide, first 90 days, onboarding checklist, team onboarding
 ---
 
-# New Team Member Onboarding 🚀
+# New Team Member Onboarding 2 🚀
 
 Welcome to Ultralytics! This guide will help you navigate your first 90 days and set you up for success.
 
