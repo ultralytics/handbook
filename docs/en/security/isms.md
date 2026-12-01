@@ -105,13 +105,13 @@ flowchart TD
 
 !!! info "Audit Schedule"
 
-    | Activity                                     | Status / Target |
-    | -------------------------------------------- | --------------- |
-    | Regular risk assessments & internal reviews  | Ongoing         |
-    | Internal audit (external firm), management review & penetration test | Annually |
-    | SOC 2 Type I & ISO 27001 audit (independent) | Completed       |
-    | HIPAA Security Rule self-assessment          | Completed       |
-    | SOC 2 Type II & ISO 27001 surveillance audit | Q1 2027         |
+    | Activity                                                             | Status / Target |
+    | -------------------------------------------------------------------- | --------------- |
+    | Regular risk assessments & internal reviews                          | Ongoing         |
+    | Internal audit (external firm), management review & penetration test | Annually        |
+    | SOC 2 Type I & ISO 27001 audit (independent)                         | Completed       |
+    | HIPAA Security Rule self-assessment                                  | Completed       |
+    | SOC 2 Type II & ISO 27001 surveillance audit                         | Q1 2027         |
 
 Our GRC platform (**[Vanta](https://app.vanta.com/)**) provides real-time compliance monitoring and evidence collection across all security controls.
 
