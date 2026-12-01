@@ -133,7 +133,7 @@ Approved in Vanta. Key policies are published on the Trust Center; others are sh
 
 - [Hardware Policy](https://handbook.ultralytics.com/tools/hardware)
 - [Software Policy](https://handbook.ultralytics.com/tools/software)
-- [Code of Business Conduct](https://handbook.ultralytics.com/legal/code-of-business-conduct-and-ethics)
+- [Code of Business Conduct and Ethics](https://handbook.ultralytics.com/legal/code-of-business-conduct-and-ethics)
 
 ### Security & Training Tools
 

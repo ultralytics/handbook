@@ -48,9 +48,9 @@ flowchart TD
 
     ***
     - **NDA**: Protects confidential information
-    - **Employment Contract**: References Code of Business Conduct
+    - **Employment Contract**: References Code of Business Conduct and Ethics
     - **Policy Acknowledgment**: Via Vanta compliance system
-    - **Code of Conduct Acknowledgment**: Via Vanta at hire and annually
+    - **Code of Business Conduct and Ethics Acknowledgment**: Via Vanta at hire and annually
 
 </div>
 
@@ -64,7 +64,7 @@ flowchart TD
 
     === "Employment/Contractor Agreement"
 
-        References our [Code of Business Conduct](../legal/code-of-business-conduct-and-ethics.md), outlining values, compliance expectations, and security practices.
+        References our [Code of Business Conduct and Ethics](../legal/code-of-business-conduct-and-ethics.md), outlining values, compliance expectations, and security practices.
 
     === "Policy Acknowledgment"
 
@@ -139,7 +139,7 @@ flowchart TD
     Your regular performance reviews include:
 
     - [x] Job performance and role competence
-    - [x] Adherence to company policies and code of conduct
+    - [x] Adherence to company policies and the Code of Business Conduct and Ethics
     - [x] Achievement of specific role objectives
     - [x] Security awareness and compliance
 
