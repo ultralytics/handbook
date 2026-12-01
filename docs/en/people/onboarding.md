@@ -49,18 +49,22 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
 ### Access Setup Sequence
 
-- Expect to first receive an invite at your **personal email** to sign into [Rippling](https://www.rippling.com/) and complete all onboarding steps there (ID verification, profile, benefits, etc.).
-- After Rippling is ready, sign into Slack with your new Ultralytics email so teammates can find you.
+- Expect to first receive an invite at your **personal email** to sign into our HR Information System (HRIS) and complete all onboarding steps there (profile, contract, benefits, etc.).
+- After your HRIS account is ready, sign into Slack with your new Ultralytics email so teammates can find you.
 - Finally, sign up to the [Ultralytics Portal](https://portal.ultralytics.com/signin)—your essential gateway for internal orientation, critical onboarding tasks, and immediate access to core company resources.
 
 ### What to Prepare
 
-| Item                     | Purpose                                        | When Needed |
-| ------------------------ | ---------------------------------------------- | ----------- |
-| **Government-issued ID** | Background check verification                  | Day 1       |
-| **Bank details**         | Payroll setup                                  | First week  |
-| **Emergency contact**    | Update in [Rippling](https://www.rippling.com) | Day 1       |
-| **Questions list**       | Reference during onboarding                    | Day 1       |
+| Item                             | Purpose                       | When Needed  |
+| -------------------------------- | ----------------------------- | ------------ |
+| **Background check information** | Background check verification | Before start |
+| **Bank details**                 | Payroll setup                 | First week   |
+| **Emergency contact**            | Update in our HRIS            | Day 1        |
+| **Questions list**               | Reference during onboarding   | Day 1        |
+
+!!! tip "Background check"
+
+    Our screening provider will contact you before your start date. Have your government-issued ID, proof of right to work and address, and previous employer contact details ready.
 
 ## First Day 🎉
 
@@ -80,7 +84,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
     **Getting your workspace ready:**
 
     - Unbox and configure hardware
-    - Install Rippling MDM on all devices
+    - Join the IT & Compliance onboarding session with the Security & Compliance Team, where your company device is enrolled in our [MDM](../tools/hardware.md#rippling-mdm-mandatory-requirement) and your role-based access is set up
     - Set up Google Workspace, Slack, GitHub
     - Sign up to the [Ultralytics Portal](https://portal.ultralytics.com/signin) post-Slack setup. This is your central operational hub, featuring real-time dashboards, vital onboarding steps, and critical tools.
     - Configure email signature (automated)
@@ -91,7 +95,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
     **Administrative setup:**
 
-    - Complete Rippling profile
+    - Complete your HRIS profile
     - Review benefits and PTO policy
     - Sign any remaining documents
     - Set up direct deposit
@@ -107,11 +111,11 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
     !!! warning "Required Compliance"
 
-        Must be completed on Day 1
+        Start on Day 1. All modules must be completed within **14 days** of your start date.
 
-    - Complete GDPR, CCPA, and security awareness training via [Vanta](https://app.vanta.com/)
+    - Complete GDPR, CCPA, and security awareness training via [Vanta](https://app.vanta.com/), plus any role-specific modules (Secure Code, HIPAA)
     - Review [Security Requirements](../security/employee-security-compliance-requirements.md)
-    - Understand [Code of Conduct](../legal/code-of-business-conduct-and-ethics.md)
+    - Read and acknowledge the [Code of Business Conduct and Ethics](../legal/code-of-business-conduct-and-ethics.md) and security policies in Vanta
     - Review [Social Media Policy](../contributions/social-media-policy.md)
 
 === "Dev Environment (90 min)"
@@ -160,7 +164,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
 
 ### Week 1 Checklist
 
-- [x] Complete all compliance training in Vanta
+- [x] Complete all compliance training in Vanta (due within 14 days of your start date)
 - [x] Read handbook: Introduction, Mission & Values, Hardware/Software policies, Development workflow
 - [x] Set up development environment and run tests successfully
 - [x] Meet your immediate team (5-10 people)
@@ -283,7 +287,7 @@ Work with your manager to define specific, measurable goals:
 
 ### End of 90 Days
 
-- **Quarterly performance review** in [Rippling](https://www.rippling.com/) with manager (60 min)
+- **Quarterly performance review** in our HRIS with manager (60 min)
     - Review accomplishments against 90-day goals
     - Discuss what's working well and areas for growth
     - Set next quarter goals and development plan
@@ -318,7 +322,7 @@ Work with your manager to define specific, measurable goals:
 
 ### Tools & Access
 
-- **Rippling**: HR, PTO, equipment, compliance training
+- **HRIS**: HR records, PTO, and performance reviews
 - **[Google Workspace](https://workspace.google.com/)**: Email, calendar, drive, docs
 - **[Slack](https://ultralytics-work.slack.com/)**: Team communication and collaboration
 - **[GitHub](https://github.com/ultralytics/)**: Code repositories and issues
