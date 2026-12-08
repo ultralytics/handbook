@@ -244,7 +244,7 @@ Feel free to reach out to team members for guidance:
 | Pablo Karnbaum          | [pablokarnbaum](https://github.com/pablokarnbaum)                     |
 | Paula Derrenger         | [pderrenger](https://github.com/pderrenger)                           |
 | Rick Hou                | [Bovey0809](https://github.com/Bovey0809)                             |
-| Sergiu Waxmann          | [sergiuwaxmann](https://github.com/sergiuwaxmann)                     |
+| Sergiu Waxmann          | [hoodstang](https://github.com/hoodstang)                             |
 | Shuai (Louis) Lyu       | [ShuaiLYU](https://github.com/ShuaiLYU)                               |
 | Thomas Chuang           | [chuang091](https://github.com/chuang091)                             |
 | Tianshu Li              | [tianshu-Li715](https://github.com/tianshu-Li715)                     |
