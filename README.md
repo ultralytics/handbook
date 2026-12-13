@@ -73,7 +73,7 @@ We welcome contributions to the Ultralytics Handbook! Your input helps keep our 
 ### Contribution Guidelines
 
 - Use clear, concise language aligned with the handbook's professional tone
-- Follow the existing structure and formatting (120-character lines, emoji usage)
+- Follow the existing structure and formatting, including emoji usage
 - Include proper frontmatter (description and keywords) on all pages
 - Test all internal links and ensure proper navigation
 - Use tables, admonitions, and formatting consistently with other pages

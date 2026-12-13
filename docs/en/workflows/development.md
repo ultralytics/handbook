@@ -53,7 +53,7 @@ flowchart TD
 
 ### 1. Fork or Sync the Repository
 
-External contributors should [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) the relevant Ultralytics repository, such as [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics), to their GitHub account.
+External contributors should [fork](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo) the relevant Ultralytics repository, such as [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics), to their GitHub account.
 
 Employees with write access should sync `main` before branching:
 
@@ -136,7 +136,7 @@ git commit -m "Fix #123: Corrected calculation error"
 
 ### 6. Create Pull Request
 
-[Submit PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) from your branch to `main`:
+[Submit PR](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request) from your branch to `main`:
 
 === "PR Checklist"
 

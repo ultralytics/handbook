@@ -1,8 +1,6 @@
 # AGENTS.md
 
-This file provides guidance to AI coding agents (Claude Code, etc.) when working with code in this repository. CLAUDE.md is a symlink to this file.
-
-This repository (AGPL-3.0) is the Markdown source for the Ultralytics company handbook published at https://handbook.ultralytics.com, covering our mission, values, onboarding, people, policies, security, and operations. It is documentation only — there is no application code.
+Markdown source of the Ultralytics Handbook (https://handbook.ultralytics.com); documentation only, no application code.
 
 ## Core Principles (CRITICAL)
 
@@ -31,28 +29,26 @@ After opening a PR:
 ## Commands
 
 ```bash
-uv pip install -r requirements.txt # install Zensical as CI does (never bare pip install)
-zensical serve                     # local preview with live reload at http://127.0.0.1:8000
-zensical build --strict            # the CI validation gate; warnings fail the build
-# Format docs/ Markdown exactly as the Actions bot does
-npx prettier@3.8.5 --tab-width 4 --print-width 120 --write "docs/**/*.md"
+uv pip install -r requirements.txt # Zensical, as CI installs it
+zensical serve                     # live preview at http://127.0.0.1:8000
+zensical build --strict            # the only CI gate (ci.yml); there are no tests
 ```
 
-- CI (`ci.yml`) runs one `build-docs` job; `zensical build --strict` is the only gate (no tests). It fails on broken internal links and anchors but not on pages missing from `nav`, so add every new page to `nav` in `mkdocs.yml`.
+## Where to look
 
-## Architecture
-
-The root `mkdocs.yml` is the transitional Zensical-compatible manifest consumed by local validation and the centralized publisher: `docs_dir: docs/en/`, `site_dir: site/`, plus navigation and metadata.
-
-Production rendering does not run in this repository. The centralized publisher reads `mkdocs.yml` and `docs/en/` from `main`; Zensical provides a minimal local preview and strict content-validation path without production-owned site chrome.
-
-Deploys: after strict validation, `ci.yml` POSTs `VERCEL_HANDBOOK_DEPLOY_HOOK` on every push and manual run on `main`; PRs, the daily schedule and other refs only validate. Releases: `tag.yml` is manual `workflow_dispatch` only, gated to the `ultralytics/handbook` repo and actor `glenn-jocher`; it publishes a git tag plus an AI-summarized GitHub release — nothing is published to a package registry.
-
-The publisher generates translations from `docs/en/`; never add translated source directories.
+- Page content → `docs/en/` (the only source language); nav, Markdown extensions and validation → `mkdocs.yml`.
+- Page authors (email → GitHub username/avatar) → `docs/mkdocs_github_authors.yaml`.
+- Build, author update and deploy hook → `.github/workflows/ci.yml`; link check → `links.yml`; formatting, labels and PR summaries → `format.yml`.
 
 ## Conventions
 
-- Ultralytics Actions (`format.yml`) auto-pushes commits to PRs with Prettier and codespell and maintains license headers — don't add or revert those commits manually.
-- Every docs page starts with YAML frontmatter containing `description:` and `keywords:`.
-- Match existing pages' concise tone, emoji usage, admonitions, and tables.
-- `links.yml` runs the lychee broken-link checker on push, PR, and a daily cron — it hits the live network, so external-site outages can fail it spuriously.
+- Every page starts with YAML frontmatter holding `description:` and `keywords:`; match neighboring pages' tone, emoji, admonitions and tables.
+- Ultralytics Actions (`format.yml`) auto-commits Prettier (`--tab-width 4` under `docs/`) and codespell fixes to PRs; Markdown prose is not hard-wrapped.
+- Add every new page to `nav` in `mkdocs.yml`: `zensical build --strict` fails on broken internal links and anchors, but not on pages missing from `nav`.
+
+## Pitfalls
+
+- Production rendering does not run here: a centralized publisher builds `mkdocs.yml` + `docs/en/` from `main` when `ci.yml` POSTs its deploy hook (pushes and manual runs on `main` only). The local Zensical preview omits production banners, analytics and site chrome by design.
+- The publisher generates the translations (`/zh/`, `/es/`) from `docs/en/`; never add translated source directories.
+- On same-repo PRs `ci.yml` commits newly found page authors to `docs/mkdocs_github_authors.yaml`; pull before pushing. Hand-edit it only to fix a renamed or wrong account.
+- `links.yml` runs lychee against live sites on every push, PR and daily, so external outages can fail it spuriously.
