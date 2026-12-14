@@ -97,6 +97,7 @@ keywords: Ultralytics legal team, corporate compliance, employment law, intellec
 
 - [Code of Business Conduct & Ethics](https://handbook.ultralytics.com/legal/code-of-business-conduct-and-ethics)
 - [GDPR Compliance Policy](https://app.vanta.com/c/ultralytics/employee/onboarding)
+- [Responsible Use Policy](https://www.ultralytics.com/legal/responsible-responsible-use-policy)
 
 ### Legal Documents
 
