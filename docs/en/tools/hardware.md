@@ -277,7 +277,7 @@ All devices must adhere to these security requirements enforced via Apple Busine
 
 !!! warning "Strict Compliance Enforcement"
 
-    Devices without properly configured Apple Business MDM:
+    Devices without properly configured Apple Business MDM, unless an approved exception applies:
 
     - ❌ Not permitted for work use
     - ❌ Blocked from accessing company resources
