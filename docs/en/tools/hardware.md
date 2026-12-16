@@ -291,12 +291,12 @@ All devices must adhere to these security requirements enforced via Apple Busine
 
 ### Requirements for BYOD
 
-| Requirement                 | Details                                          |
-| --------------------------- | ------------------------------------------------ |
-| **Approval**                | Explicit approval from manager AND IT department |
-| **MDM Installation**        | **Mandatory** Apple Business MDM enrollment, or an approved exception for unsupported operating systems      |
-| **Security Compliance**     | Must meet all security policies                  |
-| **Employee Responsibility** | You maintain and care for your device            |
+| Requirement                 | Details                                                                                                 |
+| --------------------------- | ------------------------------------------------------------------------------------------------------- |
+| **Approval**                | Explicit approval from manager AND IT department                                                        |
+| **MDM Installation**        | **Mandatory** Apple Business MDM enrollment, or an approved exception for unsupported operating systems |
+| **Security Compliance**     | Must meet all security policies                                                                         |
+| **Employee Responsibility** | You maintain and care for your device                                                                   |
 
 !!! tip "Recommendation"
 
