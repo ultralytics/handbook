@@ -218,7 +218,7 @@ flowchart TD
 **Enrollment:**
 
 - **Zero-touch:** Devices bought through Ultralytics' Apple Business account enroll automatically during first setup. Sign in when prompted and follow the on-screen steps.
-- **Manual enrollment:** For any other device, Compliance team creates your account in Apple Business and emails you instructions. You then enroll the device in **System Settings**.
+- **Manual enrollment:** For any other device, Security & Compliance team creates your account in Apple Business and emails you instructions. You then enroll the device in **System Settings**.
 - Enroll **before** accessing any company data
 - Devices that are not enrolled must not be used for work unless an [exception](#exceptions-for-unsupported-operating-systems) has been approved
 
@@ -230,9 +230,9 @@ flowchart TD
 
 To request an exception:
 
-1. Notify your manager and the Compliance team in `#help-it` **before** using the device for work
+1. Notify your manager and the Security & Compliance team in `#help-it` **before** using the device for work
 2. Apply the required security settings manually (see [Security & Compliance Policies](#security-compliance-policies) below), for example full disk encryption, a strong password, screen lock, and automatic security updates
-3. Certify to the Compliance team that these settings are applied, with supporting evidence such as screenshots
+3. Certify to the Security & Compliance team that these settings are applied, with supporting evidence such as screenshots
 4. Use the device for work only once the exception is approved
 
 Approved exceptions may be reviewed periodically, and you must keep these settings in place for as long as you use the device for work.
