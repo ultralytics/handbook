@@ -1,6 +1,6 @@
 ---
 description: Ultralytics Hardware Policy covering MacBook configurations, Apple Studio Display, mobile devices, MDM security, refresh cycles, and approval processes.
-keywords: Ultralytics hardware policy, MacBook Air, MacBook Pro, hardware refresh, mobile devices, BYOD, Rippling MDM, employee equipment
+keywords: Ultralytics hardware policy, MacBook Air, MacBook Pro, hardware refresh, mobile devices, BYOD, Apple Business MDM, employee equipment
 ---
 
 # Hardware Policy 💻
@@ -100,6 +100,7 @@ flowchart TD
     2. Submit receipts to Finance for reimbursement
     3. Follow standard [reimbursement procedures](../finance/index.md#reimbursements)
     4. Confirm purchase details with manager **before ordering**
+    4. Notify the team in `#help-it` channel to enroll the device in [Apple Business MDM](#apple-business-mdm-mandatory-requirement) before accessing company data
     5. Expect to travel for critical in-person sprints as needed
 
 ### Standard Accessories
@@ -201,30 +202,44 @@ flowchart TD
 
 ## Device Management & Security 🔒
 
-### Rippling MDM: Mandatory Requirement
+### Apple Business MDM: Mandatory Requirement
 
 !!! danger "Critical Security Requirement"
 
-    **All devices used for work MUST have Rippling MDM installed**
+    **All devices used for work MUST be enrolled in Apple Business MDM**
 
     This applies to:
 
     - MacBook Air/Pro
-    - Windows 11 devices (Windows 11 Pro required)
     - iPads
     - iPhones
-    - Android devices
     - Personal devices (BYOD)
 
-**Installation Required:**
+**Enrollment:**
 
-- Install from the device enrollment page in your Rippling account
-- Must be installed **before** accessing any company data
-- Failure to install blocks access to company resources
+- **Zero-touch:** Devices bought through Ultralytics' Apple Business account enroll automatically during first setup. Sign in when prompted and follow the on-screen steps.
+- **Manual enrollment:** For any other device, Compliance team creates your account in Apple Business and emails you instructions. You then enroll the device in **System Settings**.
+- Enroll **before** accessing any company data
+- Devices that are not enrolled must not be used for work unless an [exception](#exceptions-for-unsupported-operating-systems) has been approved
+
+### Exceptions for Unsupported Operating Systems
+
+!!! warning "Exception Required"
+
+    Apple Business MDM only manages Apple devices. Devices running operating systems it doesn't support, such as **Windows 11 Pro** or **Linux**, may be eligible for an exception.
+
+To request an exception:
+
+1. Notify your manager and the Compliance team in `#help-it` **before** using the device for work
+2. Apply the required security settings manually (see [Security & Compliance Policies](#security-compliance-policies) below), for example full disk encryption, a strong password, screen lock, and automatic security updates
+3. Certify to the Compliance team that these settings are applied, with supporting evidence such as screenshots
+4. Use the device for work only once the exception is approved
+
+Approved exceptions may be reviewed periodically, and you must keep these settings in place for as long as you use the device for work.
 
 ### Security & Compliance Policies
 
-All devices must adhere to these security requirements enforced via Rippling MDM:
+All devices must adhere to these security requirements enforced via Apple Business MDM:
 
 <div class="grid cards" markdown>
 
@@ -262,7 +277,7 @@ All devices must adhere to these security requirements enforced via Rippling MDM
 
 !!! warning "Strict Compliance Enforcement"
 
-    Devices without properly configured Rippling MDM:
+    Devices without properly configured Apple Business MDM:
 
     - ❌ Not permitted for work use
     - ❌ Blocked from accessing company resources
@@ -279,7 +294,7 @@ All devices must adhere to these security requirements enforced via Rippling MDM
 | Requirement                 | Details                                          |
 | --------------------------- | ------------------------------------------------ |
 | **Approval**                | Explicit approval from manager AND IT department |
-| **MDM Installation**        | **Mandatory** Rippling MDM enrollment            |
+| **MDM Installation**        | **Mandatory** Apple Business MDM enrollment, or an approved exception for unsupported operating systems      |
 | **Security Compliance**     | Must meet all security policies                  |
 | **Employee Responsibility** | You maintain and care for your device            |
 
