@@ -80,7 +80,7 @@ Welcome to Ultralytics! This guide will help you navigate your first 90 days and
     **Getting your workspace ready:**
 
     - Unbox and configure hardware
-    - Install Rippling MDM on all devices
+    - Complete [device enrollment or the approved exception process](../tools/hardware.md#apple-business-mdm-mandatory-requirement) before using your device for work
     - Set up Google Workspace, Slack, GitHub
     - Sign up to the [Ultralytics Portal](https://portal.ultralytics.com/signin) post-Slack setup. This is your central operational hub, featuring real-time dashboards, vital onboarding steps, and critical tools.
     - Configure email signature (automated)

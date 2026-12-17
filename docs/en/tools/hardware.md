@@ -96,11 +96,10 @@ flowchart TD
 
     For the rare approved-remote positions (outside commutable distance):
 
-    1. Order your approved equipment configuration independently
-    2. Submit receipts to Finance for reimbursement
-    3. Follow standard [reimbursement procedures](../finance/index.md#reimbursements)
-    4. Confirm purchase details with manager **before ordering**
-    4. Notify the team in `#help-it` channel to enroll the device in [Apple Business MDM](#apple-business-mdm-mandatory-requirement) before accessing company data
+    1. Confirm your equipment configuration and purchase details with your manager **before ordering**.
+    2. Order the approved equipment.
+    3. Submit receipts to Finance using the [reimbursement procedures](../finance/index.md#reimbursements).
+    4. Contact `#help-it` to complete [device enrollment](#apple-business-mdm-mandatory-requirement) before accessing company data.
     5. Expect to travel for critical in-person sprints as needed
 
 ### Standard Accessories
@@ -206,21 +205,10 @@ flowchart TD
 
 !!! danger "Critical Security Requirement"
 
-    **All devices used for work MUST be enrolled in Apple Business MDM**
+    Enroll your work Mac, iPad, or iPhone in **Apple Business MDM** before accessing company data. This includes [approved personal devices](#requirements-for-byod). For an unsupported operating system, obtain an [exception](#exceptions-for-unsupported-operating-systems) before using the device for work.
 
-    This applies to:
-
-    - MacBook Air/Pro
-    - iPads
-    - iPhones
-    - Personal devices (BYOD)
-
-**Enrollment:**
-
-- **Zero-touch:** Devices bought through Ultralytics' Apple Business account enroll automatically during first setup. Sign in when prompted and follow the on-screen steps.
-- **Manual enrollment:** For any other device, Security & Compliance team creates your account in Apple Business and emails you instructions. You then enroll the device in **System Settings**.
-- Enroll **before** accessing any company data
-- Devices that are not enrolled must not be used for work unless an [exception](#exceptions-for-unsupported-operating-systems) has been approved
+- **Automatic enrollment:** For devices purchased through Ultralytics' Apple Business account, sign in when prompted during initial setup and follow the on-screen instructions.
+- **Manual enrollment:** For other Apple devices, the Security & Compliance team creates your account and emails instructions. Follow them in **System Settings** on Mac or **Settings** on iPhone and iPad.
 
 ### Exceptions for Unsupported Operating Systems
 
@@ -239,7 +227,7 @@ Approved exceptions may be reviewed periodically, and you must keep these settin
 
 ### Security & Compliance Policies
 
-All devices must adhere to these security requirements enforced via Apple Business MDM:
+All work devices must meet these requirements, including devices with an approved exception.
 
 <div class="grid cards" markdown>
 
@@ -247,7 +235,7 @@ All devices must adhere to these security requirements enforced via Apple Busine
 
     ***
 
-    Full disk encryption (FileVault) enabled
+    Full disk encryption enabled (FileVault on Mac)
 
 - :material-key: **Strong Passwords**
 
@@ -291,12 +279,12 @@ All devices must adhere to these security requirements enforced via Apple Busine
 
 ### Requirements for BYOD
 
-| Requirement                 | Details                                                                                                 |
-| --------------------------- | ------------------------------------------------------------------------------------------------------- |
-| **Approval**                | Explicit approval from manager AND IT department                                                        |
-| **MDM Installation**        | **Mandatory** Apple Business MDM enrollment, or an approved exception for unsupported operating systems |
-| **Security Compliance**     | Must meet all security policies                                                                         |
-| **Employee Responsibility** | You maintain and care for your device                                                                   |
+| Requirement                 | Details                                                                                             |
+| --------------------------- | --------------------------------------------------------------------------------------------------- |
+| **Approval**                | Explicit approval from manager AND IT department                                                    |
+| **Device Management**       | [Apple Business MDM enrollment or an approved exception](#apple-business-mdm-mandatory-requirement) |
+| **Security Compliance**     | Must meet all security policies                                                                     |
+| **Employee Responsibility** | You maintain and care for your device                                                               |
 
 !!! tip "Recommendation"
 
