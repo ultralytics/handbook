@@ -1,6 +1,6 @@
 ---
 description: Ultralytics Security & Compliance Team overview covering responsibilities, contact information, mandatory training, and annual compliance calendar.
-keywords: Ultralytics security team, compliance, ISO 27001, SOC 2, GDPR, security training, Vanta, Rippling MDM, EU AI act, HIPAA
+keywords: Ultralytics security team, compliance, ISO 27001, SOC 2, GDPR, security training, Vanta, Apple Business MDM, EU AI act, HIPAA
 ---
 
 # Ultralytics Security & Compliance Team
@@ -133,7 +133,7 @@ Approved in Vanta. Key policies are published on the Trust Center; others are sh
 ### Security & Training Tools
 
 - **[Vanta](https://app.vanta.com/c/ultralytics/employee/onboarding)**: Delivers mandatory training programs and employee-applicable policies
-- **Rippling MDM**: Manages and secures all company devices
+- **[Apple Business MDM](../tools/hardware.md#apple-business-mdm-mandatory-requirement)**: Manages Apple devices used for work
 
 ## Compliance Calendar & Audits
 
