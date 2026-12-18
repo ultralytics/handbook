@@ -205,7 +205,9 @@ flowchart TD
 
 !!! danger "Critical Security Requirement"
 
-    Enroll your work Mac, iPad, or iPhone in **Apple Business MDM** before accessing company data. This includes [approved personal devices](#requirements-for-byod). For an unsupported operating system, obtain an [exception](#exceptions-for-unsupported-operating-systems) before using the device for work.
+    Enroll your work Mac, iPad, or iPhone in **Apple Business MDM** before accessing company data. This includes [approved personal devices](#requirements-for-byod). For an unsupported operating system, obtain an [exception](#exceptions-for-unsupported-operating-systems) before using the device for work. Personal phones used only for Slack and Gmail are covered by a [standing exception](#personal-phones).
+
+    Since November 1, 2026, new devices are enrolled in Apple Business MDM by default. If your device is still enrolled in Rippling MDM, it stays compliant until it moves to Apple Business MDM. The Security & Compliance team will contact you before the move is completed at the end of January 2027.
 
 - **Automatic enrollment:** For devices purchased through Ultralytics' Apple Business account, sign in when prompted during initial setup and follow the on-screen instructions.
 - **Manual enrollment:** For other Apple devices, the Security & Compliance team creates your account and emails instructions. Follow them in **System Settings** on Mac or **Settings** on iPhone and iPad.
@@ -214,7 +216,7 @@ flowchart TD
 
 !!! warning "Exception Required"
 
-    Apple Business MDM only manages Apple devices. Devices running operating systems it doesn't support, such as **Windows 11 Pro** or **Linux**, may be eligible for an exception.
+    Apple Business MDM only manages Apple devices. Devices running operating systems it doesn't support, such as **Windows 11 Pro**, **Linux**, or **Android** test devices, may be eligible for an exception.
 
 To request an exception:
 
@@ -223,7 +225,9 @@ To request an exception:
 3. Certify to the Security & Compliance team that these settings are applied, with supporting evidence such as screenshots
 4. Use the device for work only once the exception is approved
 
-Approved exceptions may be reviewed periodically, and you must keep these settings in place for as long as you use the device for work.
+Approved exceptions may be reviewed periodically, and you must keep these settings in place for as long as you use the device for work. IT can't remotely lock or wipe these devices, so your access to company systems is revoked at the end of your employment or engagement, or immediately if a compromise is suspected.
+
+Test devices, such as Android phones used to test YOLO apps, must not be signed in to company systems, including Slack and Gmail. Ultralytics does not issue Android work phones.
 
 ### Security & Compliance Policies
 
@@ -259,13 +263,13 @@ All work devices must meet these requirements, including devices with an approve
 
     ***
 
-    IT can remotely lock or wipe if needed
+    IT can remotely lock or wipe MDM-enrolled devices if needed
 
 </div>
 
 !!! warning "Strict Compliance Enforcement"
 
-    Devices without properly configured Apple Business MDM, unless an approved exception applies:
+    Devices without properly configured Apple Business MDM, unless an approved or standing exception applies:
 
     - ❌ Not permitted for work use
     - ❌ Blocked from accessing company resources
@@ -285,6 +289,17 @@ All work devices must meet these requirements, including devices with an approve
 | **Device Management**       | [Apple Business MDM enrollment or an approved exception](#apple-business-mdm-mandatory-requirement) |
 | **Security Compliance**     | Must meet all security policies                                                                     |
 | **Employee Responsibility** | You maintain and care for your device                                                               |
+
+### Personal Phones
+
+You may use Slack and Gmail on your personal phone without enrolling it in MDM. This is a standing exception, so no request is needed. To use them:
+
+- Lock your phone with a passcode or biometric
+- Keep the operating system on a version that still receives security updates, and install them
+- Don't jailbreak or root the phone
+- Sign in with multi-factor authentication
+
+Don't use your personal phone for any other company system, or for any environment that processes ePHI. If you leave Ultralytics, or your phone is lost or compromised, the Security & Compliance team revokes your access.
 
 !!! tip "Recommendation"
 
@@ -355,6 +370,7 @@ All work devices must meet these requirements, including devices with an approve
 - In-person handoff at office (standard)
 - IT provides pre-paid shipping labels if needed
 - All equipment must be returned within 3 business days
+- If you used a personal device for work, delete all company data and accounts from it by your last day and confirm this to the Security & Compliance team
 
 !!! warning "Equipment Return Checklist"
 
