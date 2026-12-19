@@ -208,7 +208,7 @@ keywords: Ultralytics FAQ, employee questions, company policies, expense reimbur
 
 ??? question "Can I use my personal device for work?"
 
-    Get approval from your manager and IT, then follow the [personal device requirements](../tools/hardware.md#requirements-for-byod). Company-provided hardware is recommended.
+    Get approval from your manager and IT, then follow the [personal device requirements](../tools/hardware.md#requirements-for-byod). Personal phones used only for Slack and Gmail are covered by a [standing exception](../tools/hardware.md#personal-phones) and don't require approval or MDM enrollment. Company-provided hardware is recommended.
 
 ## Development & Contributions 💻
 

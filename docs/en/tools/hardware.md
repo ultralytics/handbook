@@ -269,7 +269,7 @@ All work devices must meet these requirements, including devices with an approve
 
 !!! warning "Strict Compliance Enforcement"
 
-    Devices without properly configured Apple Business MDM, unless an approved or standing exception applies:
+    Devices without properly configured Apple Business MDM, unless covered by the [enrollment and transition rules](#apple-business-mdm-mandatory-requirement) or an [approved](#exceptions-for-unsupported-operating-systems) or [standing](#personal-phones) exception:
 
     - ❌ Not permitted for work use
     - ❌ Blocked from accessing company resources
@@ -279,16 +279,16 @@ All work devices must meet these requirements, including devices with an approve
 
 !!! info "Limited Approval"
 
-    While company-provided hardware is the standard, personal devices may be used in **limited, pre-approved circumstances**.
+    While company-provided hardware is the standard, personal devices may be used in **limited, pre-approved circumstances**, aside from the [standing exception for personal phones](#personal-phones).
 
 ### Requirements for BYOD
 
-| Requirement                 | Details                                                                                             |
-| --------------------------- | --------------------------------------------------------------------------------------------------- |
-| **Approval**                | Explicit approval from manager AND IT department                                                    |
-| **Device Management**       | [Apple Business MDM enrollment or an approved exception](#apple-business-mdm-mandatory-requirement) |
-| **Security Compliance**     | Must meet all security policies                                                                     |
-| **Employee Responsibility** | You maintain and care for your device                                                               |
+| Requirement                 | Details                                                                                                                                                                       |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Approval**                | Explicit approval from manager AND IT department (except under the [Personal Phones](#personal-phones) standing exception)                                                    |
+| **Device Management**       | [Apple Business MDM enrollment or an approved exception](#apple-business-mdm-mandatory-requirement) (except under the [Personal Phones](#personal-phones) standing exception) |
+| **Security Compliance**     | Must meet all security policies                                                                                                                                               |
+| **Employee Responsibility** | You maintain and care for your device                                                                                                                                         |
 
 ### Personal Phones
 
