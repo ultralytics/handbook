@@ -6,7 +6,6 @@ Welcome to the **Ultralytics Handbook repository**! This repository houses the s
 
 [![Check Broken links](https://github.com/ultralytics/handbook/actions/workflows/links.yml/badge.svg)](https://github.com/ultralytics/handbook/actions/workflows/links.yml)
 [![Ultralytics Actions](https://github.com/ultralytics/handbook/actions/workflows/format.yml/badge.svg)](https://github.com/ultralytics/handbook/actions/workflows/format.yml)
-[![jsDelivr hits](https://data.jsdelivr.com/v1/package/gh/ultralytics/llm/badge?style=rounded)](https://www.jsdelivr.com/package/gh/ultralytics/llm)
 
 [![Ultralytics Discord](https://img.shields.io/discord/1089800235347353640?logo=discord&logoColor=white&label=Discord&color=blue)](https://discord.com/invite/ultralytics)
 [![Ultralytics Forums](https://img.shields.io/discourse/users?server=https%3A%2F%2Fcommunity.ultralytics.com&logo=discourse&label=Forums&color=blue)](https://community.ultralytics.com)
@@ -19,7 +18,6 @@ This Handbook serves as a **living document**, evolving alongside Ultralytics' g
 ## 🧰 Technology Stack
 
 - **[Zensical](https://zensical.org/)** - Modern static site generator (by the creators of Material for MkDocs)
-- **[Ultralytics Chat](https://github.com/ultralytics/llm)** - Realtime conversational AI with open-source [chat.js](https://github.com/ultralytics/llm) implementation
 - **Ultralytics publishing service** - Production rendering and deployment
 - **[GitHub Actions](https://github.com/features/actions)** - CI/CD automation
 
