@@ -189,13 +189,9 @@ keywords: Ultralytics FAQ, employee questions, company policies, expense reimbur
 
     See [Hardware Policy](../tools/hardware.md) for complete details.
 
-??? question "Is Rippling MDM required?"
+??? question "Is device management required?"
 
-    !!! warning "Mandatory Requirement"
-
-        **Yes**, Rippling MDM is **mandatory** on all devices used for work before accessing company data.
-
-    Install from the device enrollment page in your Rippling account.
+    Yes. Complete [Apple Business MDM enrollment or the exception process for unsupported operating systems](../tools/hardware.md#apple-business-mdm-mandatory-requirement) before using a device for work.
 
 ??? question "What if my equipment breaks or gets lost?"
 
@@ -212,15 +208,7 @@ keywords: Ultralytics FAQ, employee questions, company policies, expense reimbur
 
 ??? question "Can I use my personal device for work?"
 
-    Personal devices (BYOD) require:
-
-    1. ✅ Explicit approval from manager and IT
-    2. ✅ **Mandatory Rippling MDM installation**
-    3. ✅ Compliance with all security policies
-
-    !!! info "Recommendation"
-
-        Company-provided hardware is the standard approach.
+    Get approval from your manager and IT, then follow the [personal device requirements](../tools/hardware.md#requirements-for-byod). Personal phones used only for Slack and Gmail are covered by a [standing exception](../tools/hardware.md#personal-phones) and don't require approval or MDM enrollment. Company-provided hardware is recommended.
 
 ## Development & Contributions 💻
 

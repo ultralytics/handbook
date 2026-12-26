@@ -1,6 +1,6 @@
 ---
 description: Ultralytics Software Policy covering approved applications, licensing, security requirements, acceptable use, and support procedures for all employees.
-keywords: Ultralytics software policy, software licensing, approved applications, security software, Rippling, employee software, acceptable use
+keywords: Ultralytics software policy, software licensing, approved applications, security software, Apple Business MDM, employee software, acceptable use
 ---
 
 # Software Policy 💾
@@ -24,7 +24,7 @@ While the specific application list is maintained by the Security team, the stan
 - **Operating System:** The latest version of macOS.
 - **Productivity Suite:** Core applications for documents, spreadsheets, and presentations (e.g., Google Workspace, Microsoft Office).
 - **Communication:** Company-approved tools for email, chat, and video conferencing (e.g., Slack, Google Meet).
-- **Security:** Mandatory antivirus, firewall, and device management software (**Rippling**).
+- **Security:** Mandatory antivirus, firewall, and [device management](./hardware.md#apple-business-mdm-mandatory-requirement).
 - **Web Browsers:** Approved browsers like Google Chrome with required security extensions.
 - **Technical Tools:** For developer and technical roles, this includes approved IDEs, code editors, and other development utilities.
 

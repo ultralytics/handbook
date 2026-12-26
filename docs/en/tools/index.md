@@ -20,7 +20,7 @@ This policy covers the complete lifecycle of your physical devices, from acquisi
 - **Standard Equipment:** Details on MacBook Air and MacBook Pro configurations.
 - **Refresh Cycle:** Guidelines on the 2-year refresh and upgrade process.
 - **Replacements:** The required **Apple Trade-In** process for all upgrades.
-- **Device Security:** Mandatory **Rippling MDM** installation for all devices.
+- **Device Security:** [Device enrollment and exceptions for unsupported operating systems](./hardware.md#apple-business-mdm-mandatory-requirement).
 
 ### [Software Policy](./software.md) 💾
 
@@ -53,7 +53,6 @@ This is a summary of the most common procedures. For full details, please refer 
 - **New Equipment:** Standard issue for new hires is a **MacBook Air** and **AirPods Pro 3**.
 - **Replacements & Upgrades:** You are eligible for a hardware refresh every **2 years**. The **Apple Trade-In** process is required for all replacements.
 - **Reimbursement:** For replacements, the reimbursed amount is the **net cost** (new device price minus the Apple trade-in credit).
-- **Mandatory Security:** All devices used for work (computers and mobile) **MUST** have **Rippling MDM** installed before use.
 
 ---
 

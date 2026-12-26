@@ -274,7 +274,7 @@ At Ultralytics, we respect your privacy, but it's important to understand that t
 
 To keep our systems secure, ensure productivity, and protect sensitive information, Ultralytics may, as permitted by applicable laws, monitor or access information created, stored, transmitted, or accessed through company tools and systems. This could include emails, files, internet activity, or messages exchanged via work platforms.
 
-Monitoring is done only when needed for legitimate business reasons such as security checks, compliance reviews, or to investigate potential misuse. We don't monitor without cause, and we aim to be transparent about how we handle digital tools and data. To support these monitoring objectives, we deploy a mobile device management (MDM) solution to all devices that access company systems and data. For more details, refer to our approved [Hardware Policy](https://handbook.ultralytics.com/tools/hardware).
+Monitoring is done only when needed for legitimate business reasons such as security checks, compliance reviews, or to investigate potential misuse. We don't monitor without cause, and we aim to be transparent about how we handle digital tools and data. To support these monitoring objectives, we deploy a mobile device management (MDM) solution to devices that access company systems and data, with the limited exceptions set out in the Hardware Policy, such as personal phones used only for Slack and Gmail. For more details, refer to our approved [Hardware Policy](https://handbook.ultralytics.com/tools/hardware).
 
 ### Hybrid Working
 
