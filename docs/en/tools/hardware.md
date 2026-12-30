@@ -1,6 +1,6 @@
 ---
 description: Ultralytics Hardware Policy covering MacBook configurations, Apple Studio Display, mobile devices, MDM security, refresh cycles, and approval processes.
-keywords: Ultralytics hardware policy, MacBook Air, MacBook Pro, hardware refresh, mobile devices, BYOD, Rippling MDM, employee equipment
+keywords: Ultralytics hardware policy, MacBook Air, MacBook Pro, hardware refresh, mobile devices, BYOD, Apple Business MDM, employee equipment
 ---
 
 # Hardware Policy 💻
@@ -96,11 +96,11 @@ flowchart TD
 
     For the rare approved-remote positions (outside commutable distance):
 
-    1. Order your approved equipment configuration independently
-    2. Submit receipts to Finance for reimbursement
-    3. Follow standard [reimbursement procedures](../finance/index.md#reimbursements)
-    4. Confirm purchase details with manager **before ordering**
-    5. Expect to travel for critical in-person sprints as needed
+    1. Confirm your equipment configuration and purchase details with your manager **before ordering**.
+    2. Order the approved equipment.
+    3. Submit receipts to Finance using the [reimbursement procedures](../finance/index.md#reimbursements).
+    4. Contact `#help-it` to [enroll your device](#device-management-security) before accessing company data.
+    5. Expect to travel for critical in-person sprints as needed.
 
 ### Standard Accessories
 
@@ -193,7 +193,7 @@ flowchart TD
     A([Need a mobile device]) --> B[Write a justification]
     B --> C[Submit to manager]
     C --> D{Approved?}
-    D -->|no| E([Use own device])
+    D -->|no| E([No company device issued])
     D -->|yes| F[Purchase device]
     F --> G[Submit receipt to Finance]
     G --> H([Receive reimbursement])
@@ -201,30 +201,36 @@ flowchart TD
 
 ## Device Management & Security 🔒
 
-### Rippling MDM: Mandatory Requirement
+!!! danger "Before you use a device for work"
 
-!!! danger "Critical Security Requirement"
+    - **Personal phones** — Follow the [standing exception for Slack and Gmail](#personal-phones).
+    - **All other devices** — If you own the device, get [BYOD approval](#requirements-for-byod) first. Before accessing company data, follow the [Apple Business MDM enrollment and transition rules](#apple-business-mdm) or [obtain an exception for an unsupported operating system](#exceptions-for-unsupported-operating-systems).
 
-    **All devices used for work MUST have Rippling MDM installed**
+    Devices that don't meet these requirements are blocked from company systems.
 
-    This applies to:
+### Apple Business MDM
 
-    - MacBook Air/Pro
-    - Windows 11 devices (Windows 11 Pro required)
-    - iPads
-    - iPhones
-    - Android devices
-    - Personal devices (BYOD)
+Apple Business MDM has been the default for new Macs, iPads and company iPhones since November 1, 2026. **If your device is still enrolled in Rippling MDM, it remains compliant until migration.** Security & Compliance will contact you before your device moves. The migration is scheduled to finish by the end of January 2027.
 
-**Installation Required:**
+- **Automatic enrollment** — If Ultralytics purchased your device through its Apple Business account, sign in when prompted during setup and follow the instructions.
+- **Manual enrollment** — For other Apple devices, Security & Compliance creates your account and emails instructions. Follow them in **System Settings** on Mac or **Settings** on iPhone and iPad.
 
-- Install from the device enrollment page in your Rippling account
-- Must be installed **before** accessing any company data
-- Failure to install blocks access to company resources
+### Exceptions for Unsupported Operating Systems
+
+You can request an exception for an unsupported operating system, such as Windows 11 Pro, Linux or Android on a test device.
+
+1. Notify your manager and Security & Compliance in `#help-it`.
+2. Enable screen lock and apply the [required security settings](#security-compliance-policies) manually.
+3. Confirm the settings with Security & Compliance and provide evidence, such as screenshots.
+4. Wait for approval before using the device for work.
+
+Keep these settings in place for as long as you use the device for work. Exceptions may be reviewed periodically. IT can't remotely lock or erase these devices. Security & Compliance revokes access when your employment or engagement ends, or immediately if a compromise is suspected.
+
+**Never sign in to company systems, including Slack and Gmail, on a test device.** This includes Android phones used to test YOLO apps. Ultralytics does not issue Android work phones.
 
 ### Security & Compliance Policies
 
-All devices must adhere to these security requirements enforced via Rippling MDM:
+All work devices must meet these requirements, including devices with an approved exception.
 
 <div class="grid cards" markdown>
 
@@ -232,7 +238,7 @@ All devices must adhere to these security requirements enforced via Rippling MDM
 
     ***
 
-    Full disk encryption (FileVault) enabled
+    Full disk encryption enabled (FileVault on Mac)
 
 - :material-key: **Strong Passwords**
 
@@ -256,41 +262,28 @@ All devices must adhere to these security requirements enforced via Rippling MDM
 
     ***
 
-    IT can remotely lock or wipe if needed
+    IT can remotely lock or erase an enrolled device if its enrollment method allows it
 
 </div>
 
-!!! warning "Strict Compliance Enforcement"
-
-    Devices without properly configured Rippling MDM:
-
-    - ❌ Not permitted for work use
-    - ❌ Blocked from accessing company resources
-    - ❌ Cannot access email, Slack, or internal tools
-
 ## Bring Your Own Device (BYOD) Policy 🤝
-
-!!! info "Limited Approval"
-
-    While company-provided hardware is the standard, personal devices may be used in **limited, pre-approved circumstances**.
 
 ### Requirements for BYOD
 
-| Requirement                 | Details                                          |
-| --------------------------- | ------------------------------------------------ |
-| **Approval**                | Explicit approval from manager AND IT department |
-| **MDM Installation**        | **Mandatory** Rippling MDM enrollment            |
-| **Security Compliance**     | Must meet all security policies                  |
-| **Employee Responsibility** | You maintain and care for your device            |
+Use company equipment whenever possible for standard IT support and to keep work and personal data separate. You are responsible for maintaining and securing any personal device you use for work.
 
-!!! tip "Recommendation"
+[Personal phones](#personal-phones) have a standing exception. For any other personal device, get explicit approval from your manager and IT and meet the [device management and security requirements](#device-management-security) before use.
 
-    **Company-provided hardware is strongly recommended** over BYOD for:
+### Personal Phones
 
-    - Better security and compliance
-    - Standardized support experience
-    - No personal device risk
-    - Clear separation of work/personal
+**Slack and Gmail are the only company services you may use on a personal phone.** No approval or MDM enrollment is required.
+
+- Lock your phone with a passcode or biometrics.
+- Keep the operating system on a supported version and install security updates.
+- Don't jailbreak or root the phone.
+- Sign in with multi-factor authentication.
+
+Never use a personal phone to access an environment that processes electronic protected health information (ePHI). Security & Compliance revokes access if you leave Ultralytics or your phone is lost or compromised.
 
 ## Care, Maintenance, and Support 🛠️
 
@@ -347,11 +340,13 @@ All devices must adhere to these security requirements enforced via Rippling MDM
 
 ### Return Process Upon Departure
 
-**Coordinate with your manager and IT department to return all equipment on your last day:**
+**Coordinate with your manager and IT department to return all company equipment on your last day:**
 
 - In-person handoff at office (standard)
 - IT provides pre-paid shipping labels if needed
 - All equipment must be returned within 3 business days
+
+**Personal devices** — Remove all company accounts and data by your last day and confirm removal to Security & Compliance.
 
 !!! warning "Equipment Return Checklist"
 

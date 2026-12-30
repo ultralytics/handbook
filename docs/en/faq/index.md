@@ -169,10 +169,7 @@ keywords: Ultralytics FAQ, employee questions, company policies, expense reimbur
 
     === "Remote Employees"
 
-        For the rare approved-remote roles outside commutable distance:
-        1. Order independently
-        2. Submit receipts for reimbursement
-        3. Follow [Finance procedures](../finance/index.md#reimbursements)
+        Confirm the purchase with your manager before ordering. Follow the [remote equipment process](../tools/hardware.md#new-hire-equipment-process) for reimbursement and enrollment.
 
 ??? question "When can I upgrade my equipment?"
 
@@ -189,13 +186,9 @@ keywords: Ultralytics FAQ, employee questions, company policies, expense reimbur
 
     See [Hardware Policy](../tools/hardware.md) for complete details.
 
-??? question "Is Rippling MDM required?"
+??? question "Is device management required?"
 
-    !!! warning "Mandatory Requirement"
-
-        **Yes**, Rippling MDM is **mandatory** on all devices used for work before accessing company data.
-
-    Install from the device enrollment page in your Rippling account.
+    Yes, by default. Check the [device management rules](../tools/hardware.md#device-management-security) for Apple Business MDM enrollment, the Rippling transition and exceptions.
 
 ??? question "What if my equipment breaks or gets lost?"
 
@@ -212,15 +205,7 @@ keywords: Ultralytics FAQ, employee questions, company policies, expense reimbur
 
 ??? question "Can I use my personal device for work?"
 
-    Personal devices (BYOD) require:
-
-    1. ✅ Explicit approval from manager and IT
-    2. ✅ **Mandatory Rippling MDM installation**
-    3. ✅ Compliance with all security policies
-
-    !!! info "Recommendation"
-
-        Company-provided hardware is the standard approach.
+    You can use [Slack and Gmail on a personal phone](../tools/hardware.md#personal-phones) without approval or MDM enrollment. Other personal devices require [BYOD approval](../tools/hardware.md#requirements-for-byod).
 
 ## Development & Contributions 💻
 
