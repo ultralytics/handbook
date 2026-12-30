@@ -24,7 +24,7 @@ While the specific application list is maintained by the Security team, the stan
 - **Operating System:** The latest version of macOS.
 - **Productivity Suite:** Core applications for documents, spreadsheets, and presentations (e.g., Google Workspace, Microsoft Office).
 - **Communication:** Company-approved tools for email, chat, and video conferencing (e.g., Slack, Google Meet).
-- **Security:** Mandatory antivirus, firewall, and [device management](./hardware.md#apple-business-mdm-mandatory-requirement).
+- **Security:** Mandatory antivirus and firewall protection. Follow the [device management requirements](./hardware.md#device-management-security).
 - **Web Browsers:** Approved browsers like Google Chrome with required security extensions.
 - **Technical Tools:** For developer and technical roles, this includes approved IDEs, code editors, and other development utilities.
 

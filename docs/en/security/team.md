@@ -133,7 +133,7 @@ Approved in Vanta. Key policies are published on the Trust Center; others are sh
 ### Security & Training Tools
 
 - **[Vanta](https://app.vanta.com/c/ultralytics/employee/onboarding)**: Delivers mandatory training programs and employee-applicable policies
-- **[Apple Business MDM](../tools/hardware.md#apple-business-mdm-mandatory-requirement)**: Manages Apple devices used for work
+- **[Apple Business MDM](../tools/hardware.md#apple-business-mdm)** manages enrolled Apple devices
 
 ## Compliance Calendar & Audits
 

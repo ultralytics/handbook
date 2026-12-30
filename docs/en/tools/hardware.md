@@ -99,8 +99,8 @@ flowchart TD
     1. Confirm your equipment configuration and purchase details with your manager **before ordering**.
     2. Order the approved equipment.
     3. Submit receipts to Finance using the [reimbursement procedures](../finance/index.md#reimbursements).
-    4. Contact `#help-it` to complete [device enrollment](#apple-business-mdm-mandatory-requirement) before accessing company data.
-    5. Expect to travel for critical in-person sprints as needed
+    4. Contact `#help-it` to [enroll your device](#device-management-security) before accessing company data.
+    5. Expect to travel for critical in-person sprints as needed.
 
 ### Standard Accessories
 
@@ -193,7 +193,7 @@ flowchart TD
     A([Need a mobile device]) --> B[Write a justification]
     B --> C[Submit to manager]
     C --> D{Approved?}
-    D -->|no| E([Use own device])
+    D -->|no| E([No company device issued])
     D -->|yes| F[Purchase device]
     F --> G[Submit receipt to Finance]
     G --> H([Receive reimbursement])
@@ -201,33 +201,32 @@ flowchart TD
 
 ## Device Management & Security 🔒
 
-### Apple Business MDM: Mandatory Requirement
+!!! danger "Before you use a device for work"
 
-!!! danger "Critical Security Requirement"
+    - **Personal phones** — Follow the [standing exception for Slack and Gmail](#personal-phones).
+    - **All other devices** — If you own the device, get [BYOD approval](#requirements-for-byod) first. Before accessing company data, follow the [Apple Business MDM enrollment and transition rules](#apple-business-mdm) or [obtain an exception for an unsupported operating system](#exceptions-for-unsupported-operating-systems).
 
-    Enroll your work Mac, iPad, or iPhone in **Apple Business MDM** before accessing company data. This includes [approved personal devices](#requirements-for-byod). For an unsupported operating system, obtain an [exception](#exceptions-for-unsupported-operating-systems) before using the device for work. Personal phones used only for Slack and Gmail are covered by a [standing exception](#personal-phones).
+    Devices that don't meet these requirements are blocked from company systems.
 
-    Since November 1, 2026, new devices are enrolled in Apple Business MDM by default. If your device is still enrolled in Rippling MDM, it stays compliant until it moves to Apple Business MDM. The Security & Compliance team will contact you before the move is completed at the end of January 2027.
+### Apple Business MDM
 
-- **Automatic enrollment:** For devices purchased through Ultralytics' Apple Business account, sign in when prompted during initial setup and follow the on-screen instructions.
-- **Manual enrollment:** For other Apple devices, the Security & Compliance team creates your account and emails instructions. Follow them in **System Settings** on Mac or **Settings** on iPhone and iPad.
+Apple Business MDM has been the default for new Macs, iPads and company iPhones since November 1, 2026. **If your device is still enrolled in Rippling MDM, it remains compliant until migration.** Security & Compliance will contact you before your device moves. The migration is scheduled to finish by the end of January 2027.
+
+- **Automatic enrollment** — If Ultralytics purchased your device through its Apple Business account, sign in when prompted during setup and follow the instructions.
+- **Manual enrollment** — For other Apple devices, Security & Compliance creates your account and emails instructions. Follow them in **System Settings** on Mac or **Settings** on iPhone and iPad.
 
 ### Exceptions for Unsupported Operating Systems
 
-!!! warning "Exception Required"
+You can request an exception for an unsupported operating system, such as Windows 11 Pro, Linux or Android on a test device.
 
-    Apple Business MDM only manages Apple devices. Devices running operating systems it doesn't support, such as **Windows 11 Pro**, **Linux**, or **Android** test devices, may be eligible for an exception.
+1. Notify your manager and Security & Compliance in `#help-it`.
+2. Enable screen lock and apply the [required security settings](#security-compliance-policies) manually.
+3. Confirm the settings with Security & Compliance and provide evidence, such as screenshots.
+4. Wait for approval before using the device for work.
 
-To request an exception:
+Keep these settings in place for as long as you use the device for work. Exceptions may be reviewed periodically. IT can't remotely lock or erase these devices. Security & Compliance revokes access when your employment or engagement ends, or immediately if a compromise is suspected.
 
-1. Notify your manager and the Security & Compliance team in `#help-it` **before** using the device for work
-2. Apply the required security settings manually (see [Security & Compliance Policies](#security-compliance-policies) below), for example full disk encryption, a strong password, screen lock, and automatic security updates
-3. Certify to the Security & Compliance team that these settings are applied, with supporting evidence such as screenshots
-4. Use the device for work only once the exception is approved
-
-Approved exceptions may be reviewed periodically, and you must keep these settings in place for as long as you use the device for work. IT can't remotely lock or wipe these devices, so your access to company systems is revoked at the end of your employment or engagement, or immediately if a compromise is suspected.
-
-Test devices, such as Android phones used to test YOLO apps, must not be signed in to company systems, including Slack and Gmail. Ultralytics does not issue Android work phones.
+**Never sign in to company systems, including Slack and Gmail, on a test device.** This includes Android phones used to test YOLO apps. Ultralytics does not issue Android work phones.
 
 ### Security & Compliance Policies
 
@@ -263,52 +262,28 @@ All work devices must meet these requirements, including devices with an approve
 
     ***
 
-    IT can remotely lock or wipe MDM-enrolled devices if needed
+    IT can remotely lock or erase an enrolled device if its enrollment method allows it
 
 </div>
 
-!!! warning "Strict Compliance Enforcement"
-
-    Devices without properly configured Apple Business MDM, unless covered by the [enrollment and transition rules](#apple-business-mdm-mandatory-requirement) or an [approved](#exceptions-for-unsupported-operating-systems) or [standing](#personal-phones) exception:
-
-    - ❌ Not permitted for work use
-    - ❌ Blocked from accessing company resources
-    - ❌ Cannot access email, Slack, or internal tools
-
 ## Bring Your Own Device (BYOD) Policy 🤝
-
-!!! info "Limited Approval"
-
-    While company-provided hardware is the standard, personal devices may be used in **limited, pre-approved circumstances**, aside from the [standing exception for personal phones](#personal-phones).
 
 ### Requirements for BYOD
 
-| Requirement                 | Details                                                                                                                                                                       |
-| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Approval**                | Explicit approval from manager AND IT department (except under the [Personal Phones](#personal-phones) standing exception)                                                    |
-| **Device Management**       | [Apple Business MDM enrollment or an approved exception](#apple-business-mdm-mandatory-requirement) (except under the [Personal Phones](#personal-phones) standing exception) |
-| **Security Compliance**     | Must meet all security policies                                                                                                                                               |
-| **Employee Responsibility** | You maintain and care for your device                                                                                                                                         |
+Use company equipment whenever possible for standard IT support and to keep work and personal data separate. You are responsible for maintaining and securing any personal device you use for work.
+
+[Personal phones](#personal-phones) have a standing exception. For any other personal device, get explicit approval from your manager and IT and meet the [device management and security requirements](#device-management-security) before use.
 
 ### Personal Phones
 
-You may use Slack and Gmail on your personal phone without enrolling it in MDM. This is a standing exception, so no request is needed. To use them:
+**Slack and Gmail are the only company services you may use on a personal phone.** No approval or MDM enrollment is required.
 
-- Lock your phone with a passcode or biometric
-- Keep the operating system on a version that still receives security updates, and install them
-- Don't jailbreak or root the phone
-- Sign in with multi-factor authentication
+- Lock your phone with a passcode or biometrics.
+- Keep the operating system on a supported version and install security updates.
+- Don't jailbreak or root the phone.
+- Sign in with multi-factor authentication.
 
-Don't use your personal phone for any other company system, or for any environment that processes ePHI. If you leave Ultralytics, or your phone is lost or compromised, the Security & Compliance team revokes your access.
-
-!!! tip "Recommendation"
-
-    **Company-provided hardware is strongly recommended** over BYOD for:
-
-    - Better security and compliance
-    - Standardized support experience
-    - No personal device risk
-    - Clear separation of work/personal
+Never use a personal phone to access an environment that processes electronic protected health information (ePHI). Security & Compliance revokes access if you leave Ultralytics or your phone is lost or compromised.
 
 ## Care, Maintenance, and Support 🛠️
 
@@ -365,12 +340,13 @@ Don't use your personal phone for any other company system, or for any environme
 
 ### Return Process Upon Departure
 
-**Coordinate with your manager and IT department to return all equipment on your last day:**
+**Coordinate with your manager and IT department to return all company equipment on your last day:**
 
 - In-person handoff at office (standard)
 - IT provides pre-paid shipping labels if needed
 - All equipment must be returned within 3 business days
-- If you used a personal device for work, delete all company data and accounts from it by your last day and confirm this to the Security & Compliance team
+
+**Personal devices** — Remove all company accounts and data by your last day and confirm removal to Security & Compliance.
 
 !!! warning "Equipment Return Checklist"
 

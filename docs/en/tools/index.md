@@ -20,7 +20,7 @@ This policy covers the complete lifecycle of your physical devices, from acquisi
 - **Standard Equipment:** Details on MacBook Air and MacBook Pro configurations.
 - **Refresh Cycle:** Guidelines on the 2-year refresh and upgrade process.
 - **Replacements:** The required **Apple Trade-In** process for all upgrades.
-- **Device Security:** [Device enrollment and exceptions for unsupported operating systems](./hardware.md#apple-business-mdm-mandatory-requirement).
+- **Device Security:** [Device enrollment and exceptions](./hardware.md#device-management-security).
 
 ### [Software Policy](./software.md) 💾
 

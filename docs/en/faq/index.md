@@ -169,10 +169,7 @@ keywords: Ultralytics FAQ, employee questions, company policies, expense reimbur
 
     === "Remote Employees"
 
-        For the rare approved-remote roles outside commutable distance:
-        1. Order independently
-        2. Submit receipts for reimbursement
-        3. Follow [Finance procedures](../finance/index.md#reimbursements)
+        Confirm the purchase with your manager before ordering. Follow the [remote equipment process](../tools/hardware.md#new-hire-equipment-process) for reimbursement and enrollment.
 
 ??? question "When can I upgrade my equipment?"
 
@@ -191,7 +188,7 @@ keywords: Ultralytics FAQ, employee questions, company policies, expense reimbur
 
 ??? question "Is device management required?"
 
-    Yes. Complete [Apple Business MDM enrollment or the exception process for unsupported operating systems](../tools/hardware.md#apple-business-mdm-mandatory-requirement) before using a device for work.
+    Yes, by default. Check the [device management rules](../tools/hardware.md#device-management-security) for Apple Business MDM enrollment, the Rippling transition and exceptions.
 
 ??? question "What if my equipment breaks or gets lost?"
 
@@ -208,7 +205,7 @@ keywords: Ultralytics FAQ, employee questions, company policies, expense reimbur
 
 ??? question "Can I use my personal device for work?"
 
-    Get approval from your manager and IT, then follow the [personal device requirements](../tools/hardware.md#requirements-for-byod). Personal phones used only for Slack and Gmail are covered by a [standing exception](../tools/hardware.md#personal-phones) and don't require approval or MDM enrollment. Company-provided hardware is recommended.
+    You can use [Slack and Gmail on a personal phone](../tools/hardware.md#personal-phones) without approval or MDM enrollment. Other personal devices require [BYOD approval](../tools/hardware.md#requirements-for-byod).
 
 ## Development & Contributions 💻
 
