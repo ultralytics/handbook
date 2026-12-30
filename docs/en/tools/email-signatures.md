@@ -20,6 +20,7 @@ The standard signature will appear in your email client as shown below.
     <td style="vertical-align: middle">
       <img
         src="https://lh3.googleusercontent.com/a/ACg8ocL27P7pVeDI5jgSam8g64HCBR1C_C1mbkBUZJ0rANJLrAk89fIC=s96-c"
+        alt="Profile photo"
         width="75"
         height="75"
         style="border-radius: 50%; margin-right: 10px; object-fit: cover; display: block"
@@ -48,6 +49,7 @@ For manual setup in other email clients, use the HTML code below.
         <td style="vertical-align: middle">
             <img
                 src="https://lh3.googleusercontent.com/a/ACg8ocL27P7pVeDI5jgSam8g64HCBR1C_C1mbkBUZJ0rANJLrAk89fIC=s96-c"
+                alt="Profile photo"
                 width="75"
                 height="75"
                 style="border-radius: 50%; margin-right: 10px; object-fit: cover; display: block"
