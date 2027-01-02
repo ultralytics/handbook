@@ -57,7 +57,7 @@ If you find such content already published, do not quote it in an issue or PR. T
 
 - Every merge to `main` goes live in English, Chinese and Spanish, with no staging step: `ci.yml` calls a deploy hook and a publisher outside this repository builds `main`. It generates the translations, so never add translated source directories.
 - A failed `ci.yml` run on `main` only skips the hook. The publisher's next build still ships `main`, so fix or revert at once.
-- The publisher builds every Markdown file under `docs/en/`, including pages missing from `nav`, and also serves each page's raw Markdown. There is no draft or hidden page, and `zensical build --strict` does not report a page that `nav` omits.
+- The publisher builds every Markdown file under `docs/en/`, including pages missing from `nav`, and also serves each page's raw Markdown. There is no draft or hidden page, and `zensical build --strict` does not report a page that `nav` omits, so add every new page to `nav` in `mkdocs.yml`.
 - Nothing redirects old URLs. Renaming or moving a page breaks its links in every language and on other sites, so keep the path unless the move is the point of the PR.
 - `zensical serve` and `zensical build --strict` check content, links and anchors, not the production look. Banners, analytics, diagram colors and site chrome belong to the publisher; do not add them back here.
 
