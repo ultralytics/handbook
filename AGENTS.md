@@ -1,54 +1,74 @@
 # AGENTS.md
 
-Markdown source of the Ultralytics Handbook (https://handbook.ultralytics.com); documentation only, no application code.
+Markdown source of the public Ultralytics Handbook (https://handbook.ultralytics.com). Employees act on these pages, and anyone can read them.
 
-## Core Principles (CRITICAL)
+## Core Principles
 
-**Less is more. The simplest solution is the best solution.** The action hierarchy for every change: **Delete > Replace > Add**.
+**Delete > Replace > Add.** The best change removes code, the next best edits what exists, and new code is the last resort, because every line kept costs review, maintenance and runtime. Duplicated code, and work spent improving code that should not exist, are our most common failures. Apply these to code you write and to code you review:
 
-1. **Solve at the owner**: Put behavior in the code path that owns or observes it. For fixes, never guard a symptom with a staleness check, initialization flag, skip-first-call branch, or `try/except` around broken logic; relocate the trigger and delete the wrong path. For features, extend the existing owner rather than creating a parallel abstraction.
-2. **Search and reuse first**: Search the whole repository before creating a feature, component, helper, workflow, or utility. Reuse or adapt what exists, consolidate in-scope duplication in the shared owner, and delete duplicate paths. Three similar lines beat a helper nobody else calls.
-3. **Delete and modify existing code before creating new code**: Bugfixes are net-negative by default unless deletion and relocation are demonstrably impossible. A new file must first prove it cannot fit cleanly in an existing owner.
-4. **Keep scope minimal**: Implement only the simplest complete solution. Avoid impossible-state handling, speculative flags, compatibility shims, policy scaffolding, and unrelated cleanup. Tests are out of scope by default — rely on existing coverage and focused validation; only an uncovered, high-risk regression path justifies minimal new test code.
-5. **Ship zero-regression, production-ready changes**: Understand what you remove instead of retaining broken code as insurance. Remove unused imports, functions, types, files, and comments; run relevant cleanup checks; and thoroughly debug and validate the changed owner. Do not break existing features or workflows unless the PR intentionally removes them with evidence.
+1. **Question it first.** Reason from first principles, not from the code or request as given: what real problem does this solve, and what breaks without it? Never optimize, extend or fix something that should not exist. When it solves no real problem for anyone, outside users included, delete it if it is in scope, otherwise say so before building on it.
+2. **Deduplicate: modify existing code before adding new code.** Most duplication is new code written where existing code should have changed. Before adding a function, component, route, setting, workflow or file, search the whole repository for code that already does the job or nearly does it. Search for what the code does (the calls, constants, messages and strings it would contain), because a copy rarely has the same name. Then change that code to cover the new case: add a parameter or hook, or extract the shared part and call it from both places. Never copy a function, parent method or component to change one step, and never paste the same block into several places. When you add a shared owner, move every existing copy to it and delete the old code in the same PR. When the same change belongs in two copies, merge them first. Before opening a PR, compare every addition with the rest of the diff and with existing code outside it, and merge any copies. Keep two similar pieces only when they must behave differently, cannot share code, or merging them would leave more code, never because merging them is more work.
+3. **Fix causes, not symptoms, without growing the code.** Change the code that causes the problem instead of hiding it behind a guard, flag, retry or `try/except`, or keeping two copies of state in sync. A bug fix should add no net lines of code, not counting docs and comments: correct the faulty lines, or delete what made the bug possible. If it cannot, add the fewest lines that solve it, and be able to say what breaks without each one.
+4. **Keep it small: every line must earn its place.** Build the simplest complete solution to the problem at hand: no speculative options, compatibility shims, helpers with one caller, handling for states that cannot occur, or unrelated cleanup. There is no fixed line limit, but the more code a PR adds, not counting docs and comments, the stronger its reason must be for why it cannot be smaller. Add a test only for a high-risk path that existing tests miss.
+5. **Keep it fast.** Do not add latency, memory, network calls, bundle size or cost that the result does not need. Look for repeated work, extra requests and queries, and sequential calls that could be batched. When you touch a hot path or claim a speedup, measure the complete operation before and after, and drop an optimization that does not earn its code.
+6. **Ship it working.** Keep existing behavior unless removing it is the point of the change and the evidence shows nobody needs it. Run the real changed path, but never against production, remove everything the change leaves unused, and say what you did not verify.
 
-**Review gate:** for every addition, the reviewer decides whether deleting or changing existing code would have fixed the problem instead — if it would, that is a blocking finding. A missing or thin PR description is never itself a finding.
+**Review gate: duplication comes first, before looking for bugs.** Take each function, method, component, route, script and block of several lines the diff under review adds, one by one but with the searches batched, and search for its twin as principle 2 describes: in the rest of its file and parent class, elsewhere in the diff, and in the rest of the repository. Report every twin as a blocking finding, with the other copy's `file:line` and the change that leaves one owner, unless the code shows that a principle 2 exception applies. Then ask whether each addition should exist at all, whether deleting or modifying existing code would have been enough, and whether it makes anything measurably slower than the result needs. Those are blocking findings too, never suggestions. Judge the code, not the PR's title or description: they may be missing, outdated or wrong, and that is never a finding.
 
-NEVER push to `main`. NEVER force push. Always start work in a new git worktree (`git worktree add`) on a feature branch and open a PR — never edit the primary checkout directly, it may hold in-flight work.
+**Follow-up reviews finish a review, they do not start it over.** Check that earlier findings are settled, then review everything that changed since the last review as strictly as the first time, including fixes the reviewer asked for. On code that was already reviewed, raise something new only if it is HIGH or CRITICAL. Accept a maintainer's decision, and any rejection that holds up in the code. In every review, give the smallest fix for each finding, preferably one that deletes or changes lines, and never ask for a guard, option, test or abstraction that the problem does not need.
 
 ## PR Workflow
 
-After opening a PR:
+Work on a feature branch in a new git worktree (`git fetch origin main && git worktree add --no-track ../<name> -b <branch> origin/main`), because the primary checkout may hold in-flight work. Read your full diff against the Core Principles and fix what you find, then open a PR. Never push to `main` and never force-push. After opening a PR:
 
-1. Wait for the automated PR review and auto-format commit from Ultralytics Actions (`format.yml`), then pull and address every finding.
-2. Review the full diff in-session against the Core Principles, performance, and the review gate above, then batch the fixes into one commit and push. After each round of bot or human commits, pull and resume the same reviewer on `<last-reviewed-sha>..HEAD` plus anything that delta could have invalidated. Repeat until the local head matches the live head.
-3. Hand off or merge only on a clean final pass: one cold full-diff review returning LGTM with no findings, on a head that is still live at merge time.
-4. Never fight other commits: Ultralytics Actions pushes auto-format and header commits, and multiple users may work on the same PR. `git pull --rebase` before pushing; never reset or revert commits you did not author.
-5. After the PR merges, clean up: remove local worktrees and branches for it, then `git checkout main && git pull`.
+1. **Wait for the `actions` check and the review**, then pull. The check pushes an auto-format commit when needed. `UltralyticsAssistant` posts the opening review, except on PRs opened by bots or by that account. Every push runs the check, so a green check does not mean that a review you requested has arrived: look for the review itself.
+2. **Handle every finding**, from `UltralyticsAssistant` and from people, suggestions included. Check each one against the code and the Core Principles first, since reviewers can be wrong:
+   - **Accept:** fix it at its owner, everywhere it applies, push all fixes together, and reply with the commit.
+   - **Reject:** reply with the evidence. Reject a finding whose fix would add code for a case that does not happen.
+   - **Do not let fixes grow the PR.** Look first for the fix that deletes or changes code. When a round of fixes adds more code than it removes, ask whether the code that attracts the findings should exist at all.
 
-## Commands
+   Reply in the finding's own thread and resolve it, or in the PR discussion if it has no thread. When you reject a person's finding, leave it for them to resolve. Silence is not an answer: the next review reads those replies.
 
-```bash
-uv pip install -r requirements.txt # Zensical, as CI installs it
-zensical serve                     # live preview at http://127.0.0.1:8000
-zensical build --strict            # the only CI gate (ci.yml); there are no tests
-```
+3. **Request a new review** (`gh pr edit <number> --add-reviewer UltralyticsAssistant`) once your fixes are pushed, your replies are posted and the `actions` check for that push has finished, because a push does not start one. Then repeat from step 1. Skip it on that account's own PRs, when its last review left nothing blocking open on the live head, or when no commit or reply followed that review. Make **at most 3 requests per PR**, counting everyone's. Never flip code back and forth between findings: keep the version that fits the Core Principles and say why in the thread. Handle the last requested review like the others, then stop requesting. If a serious finding is still open, the approach is usually wrong: reconsider the change from principle 1, and comment on the PR with what is open and what you recommend, for a maintainer to decide.
+4. **Read the full diff once more** against the Core Principles, or have a fresh agent do it when the automated review failed or did not run. Call the PR ready, or merge it, only when that read is clean on the live head, checks pass, every finding is answered, and no serious finding or person's objection is open.
+5. **Share the branch.** Bots and people push to it too: `git pull --rebase` before pushing, and never reset or revert commits you did not author.
+6. **Clean up after the merge:** remove the PR's worktree and branch, and fast-forward local `main` if nobody is working in it.
 
-## Where to look
+## Policy text
 
-- Page content → `docs/en/` (the only source language); nav, Markdown extensions and validation → `mkdocs.yml`.
-- Page authors (email → GitHub username/avatar) → `docs/mkdocs_github_authors.yaml`.
-- Build, author update and deploy hook → `.github/workflows/ci.yml`; link check → `links.yml`; formatting, labels and PR summaries → `format.yml`.
+- **The team that owns a policy decides what it says; you never do.** Amounts, dates, eligibility, entitlements, approval steps, security requirements and certification claims change only when a person from the owning team (People, Finance, Legal, Security & Compliance) asks for it or approves it in the PR. Typos, links, formatting and navigation need no such decision.
+- When two pages disagree, or a page looks wrong or outdated, report both passages and ask the owner which is right. Never pick one yourself, and never fill a gap with a plausible rule or number.
+- `docs/en/legal/code-of-business-conduct-and-ethics.md` mirrors a document approved outside this repository that employees formally acknowledge. Do not reword, reorder or shorten it, not even its repeated headings: the page would no longer match what people agreed to.
+- The same rule is often repeated on the FAQ, onboarding, People and Finance pages. When an approved change lands in the policy page, search `docs/en/` for the old wording and number and update every copy in the same PR. When you add a mention elsewhere, link to the policy page instead of restating it.
+- A new per diem rate in `docs/en/finance/travel.md` needs its official source and effective date on the page.
+- Do not add or remove people in the development team table of `docs/en/contributions/how-to-contribute.md` on your own evidence; a maintainer confirms who is listed.
+
+## What must never appear here
+
+The repository, its history and its PRs are public, so a later commit does not remove a leak. Keep these out of pages, commits, PR text and screenshots:
+
+- Personal data of employees, candidates or customers: pay, leave, health, performance, private contact details. Use invented people in examples.
+- Customer names and contract terms, revenue, headcount plans, internal metrics, unreleased products, and details of security controls or incidents that the page does not already publish.
+- Direct links into internal HR or device enrollment systems, and the address of an individual who handles money. Write "your Rippling account" or "email the finance team": a named payment contact invites fraud.
+
+If you find such content already published, do not quote it in an issue or PR. Tell a maintainer privately, or write to security@ultralytics.com.
+
+## What a merge publishes
+
+- Every merge to `main` goes live in English, Chinese and Spanish, with no staging step: `ci.yml` calls a deploy hook and a publisher outside this repository builds `main`. It generates the translations, so never add translated source directories.
+- A failed `ci.yml` run on `main` only skips the hook. The publisher's next build still ships `main`, so fix or revert at once.
+- The publisher builds every Markdown file under `docs/en/`, including pages missing from `nav`, and also serves each page's raw Markdown. There is no draft or hidden page, and `zensical build --strict` does not report a page that `nav` omits.
+- Nothing redirects old URLs. Renaming or moving a page breaks its links in every language and on other sites, so keep the path unless the move is the point of the PR.
+- `zensical serve` and `zensical build --strict` check content, links and anchors, not the production look. Banners, analytics, diagram colors and site chrome belong to the publisher; do not add them back here.
 
 ## Conventions
 
-- Every page starts with YAML frontmatter holding `description:` and `keywords:`; match neighboring pages' tone, emoji, admonitions and tables.
-- Ultralytics Actions (`format.yml`) auto-commits Prettier (`--tab-width 4` under `docs/`) and codespell fixes to PRs; Markdown prose is not hard-wrapped.
-- Add every new page to `nav` in `mkdocs.yml`: `zensical build --strict` fails on broken internal links and anchors, but not on pages missing from `nav`.
+- Every page starts with YAML frontmatter holding `description:` and `keywords:`.
+- Write evergreen text: no year stamps, targets or "new" and "currently" claims that expire, unless the date is part of the policy.
+- Write Ultralytics URLs without a trailing slash.
+- Mermaid diagrams set no colors or styles, because the publisher owns them: use `flowchart TD`, short sentence-case labels and no HTML or icons, and mark only rejected outcomes, with `:::error`.
 
 ## Pitfalls
 
-- Production rendering does not run here: a centralized publisher builds `mkdocs.yml` + `docs/en/` from `main` when `ci.yml` POSTs its deploy hook (pushes and manual runs on `main` only). The local Zensical preview omits production banners, analytics and site chrome by design.
-- The publisher generates the translations (`/zh/`, `/es/`) from `docs/en/`; never add translated source directories.
-- On same-repo PRs `ci.yml` commits newly found page authors to `docs/mkdocs_github_authors.yaml`; pull before pushing. Hand-edit it only to fix a renamed or wrong account.
-- `links.yml` runs lychee against live sites on every push, PR and daily, so external outages can fail it spuriously.
+- On same-repo PRs `ci.yml` commits new page authors, with their commit email, to `docs/mkdocs_github_authors.yaml`; pull before pushing, and commit from a GitHub noreply address to keep a private one out. Hand-edit the file only to fix a renamed or wrong account, and fix the same account in the development team table.
+- `links.yml` checks live sites on every push, PR and day, so an outage elsewhere can fail it. Rerun before you change a link, and never point a policy at a different source only to make the check pass.
