@@ -3,7 +3,7 @@
 # Transitional MkDocs-compatible configuration consumed by Zensical validation and the centralized publisher.
 # Build with: zensical build --strict
 # Serve locally: zensical serve
-# Deploy: publisher rebuild hook on every main push, plus a daily backstop
+# Deploy: publisher rebuild hook on every main push and manual run on main
 
 # Site metadata
 site_name: Ultralytics Handbook
